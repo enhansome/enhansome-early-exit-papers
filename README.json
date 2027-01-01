@@ -19,11 +19,11 @@
                     "id": 782269816,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-09T23:53:33Z",
-                    "open_issues": 4,
+                    "last_commit": "2026-12-22T00:18:45Z",
+                    "open_issues": 3,
                     "owner": "kyegomez",
                     "repo": "Mixture-of-Depths",
-                    "stars": 124,
+                    "stars": 125,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:50:27.600Z"
@@ -107,7 +107,7 @@
                     "open_issues": 0,
                     "owner": "raymin0223",
                     "repo": "fast_robust_early_exit",
-                    "stars": 67,
+                    "stars": 68,
                     "topics": [
                       "autoregressive-models",
                       "early-exiting",
@@ -183,7 +183,7 @@
                     "open_issues": 31,
                     "owner": "autoliuweijie",
                     "repo": "FastBERT",
-                    "stars": 605,
+                    "stars": 604,
                     "topics": [
                       "acl2020",
                       "bert",
@@ -208,7 +208,7 @@
                     "open_issues": 3,
                     "owner": "castorini",
                     "repo": "DeeBERT",
-                    "stars": 161,
+                    "stars": 160,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:50:27.600Z"
@@ -471,7 +471,7 @@
                     "open_issues": 1351,
                     "owner": "facebookresearch",
                     "repo": "fairseq",
-                    "stars": 32209,
+                    "stars": 32195,
                     "topics": [
                       "artificial-intelligence",
                       "python",
@@ -759,7 +759,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:54:49.948Z",
+    "last_updated": "2027-01-01T17:19:44.134Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of early exiting (LLM, CV, NLP, etc)",
@@ -771,7 +771,7 @@
       "open_issues": 0,
       "owner": "falcon-xu",
       "repo": "early-exit-papers",
-      "stars": 74,
+      "stars": 75,
       "topics": [
         "awesome-list",
         "cnn",

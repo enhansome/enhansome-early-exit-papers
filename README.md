@@ -10,7 +10,7 @@ A curated list of early exiting.
 
 1. Mixture-of-Depths: Dynamically allocating compute in transformer-based language models. arxiv 2024.
 
-   *David Raposo, Sam Ritter, Blake Richards, Timothy Lillicrap, Peter Conway Humphreys, Adam Santoro*. \[[pdf](https://arxiv.org/abs/2404.02258)] \[[code](https://github.com/kyegomez/Mixture-of-Depths) ⭐ 124 | 🐛 4 | 🌐 Python | 📅 2026-11-09]
+   *David Raposo, Sam Ritter, Blake Richards, Timothy Lillicrap, Peter Conway Humphreys, Adam Santoro*. \[[pdf](https://arxiv.org/abs/2404.02258)] \[[code](https://github.com/kyegomez/Mixture-of-Depths) ⭐ 125 | 🐛 3 | 🌐 Python | 📅 2026-12-22]
 
 2. EE-Tuning: An Economical yet Scalable Solution for Tuning Early-Exit Large Language Models. arxiv 2024.
 
@@ -26,7 +26,7 @@ A curated list of early exiting.
 
 5. Fast and Robust Early-Exiting Framework for Autoregressive Language Models with Synchronized Parallel Decoding. EMNLP 2023.
 
-   *Sangmin Bae, Jongwoo Ko, Hwanjun Song, Se-Young Yun.* \[[pdf](https://arxiv.org/abs/2310.05424)] \[[code](https://github.com/raymin0223/fast_robust_early_exit) ⭐ 67 | 🐛 0 | 🌐 Python | 📅 2024-09-28]
+   *Sangmin Bae, Jongwoo Ko, Hwanjun Song, Se-Young Yun.* \[[pdf](https://arxiv.org/abs/2310.05424)] \[[code](https://github.com/raymin0223/fast_robust_early_exit) ⭐ 68 | 🐛 0 | 🌐 Python | 📅 2024-09-28]
 
 6. Accelerating Inference in Large Language Models with a Unified Layer Skipping Strategy. arxiv 2024.
 
@@ -68,11 +68,11 @@ A curated list of early exiting.
 
 1. FastBERT: a Self-distilling BERT with Adaptive Inference Time. ACL 2020.
 
-   *Weijie Liu, Peng Zhou, Zhiruo Wang, Zhe Zhao, Haotang Deng, and Qi Ju.* \[[pdf](https://aclanthology.org/2020.acl-main.537.pdf)] \[[code](https://github.com/autoliuweijie/FastBERT) ⭐ 605 | 🐛 31 | 🌐 Python | 📅 2021-10-29]
+   *Weijie Liu, Peng Zhou, Zhiruo Wang, Zhe Zhao, Haotang Deng, and Qi Ju.* \[[pdf](https://aclanthology.org/2020.acl-main.537.pdf)] \[[code](https://github.com/autoliuweijie/FastBERT) ⭐ 604 | 🐛 31 | 🌐 Python | 📅 2021-10-29]
 
 2. DeeBERT: Dynamic Early Exiting for Accelerating BERT Inference. ACL 2020.
 
-   *Ji Xin, Raphael Tang, Jaejun Lee, Yaoliang Yu, and Jimmy Lin.* \[[pdf](https://aclanthology.org/2020.acl-main.204.pdf)] \[[code](https://github.com/castorini/DeeBERT) ⭐ 161 | 🐛 3 | 🌐 Python | 📅 2022-03-25]
+   *Ji Xin, Raphael Tang, Jaejun Lee, Yaoliang Yu, and Jimmy Lin.* \[[pdf](https://aclanthology.org/2020.acl-main.204.pdf)] \[[code](https://github.com/castorini/DeeBERT) ⭐ 160 | 🐛 3 | 🌐 Python | 📅 2022-03-25]
 
 3. BERT Loses Patience: Fast and Robust Inference with Early Exit. NeurIPS 2020.
 
@@ -312,4 +312,4 @@ This repository is built upon [awesome-early-exiting](https://github.com/txsun19
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
